@@ -1,5 +1,5 @@
 // src/context/AuthContext.tsx
-import { createContext, useContext, useState, ReactNode } from "react";
+import { createContext, useContext, useState, type ReactNode } from "react";
 type AuthUser = { token: string; username: string } | null;
 type AuthContextType = {
   user: AuthUser;
